@@ -26,7 +26,8 @@ before the test is run.
 ## 2. Required equipment
 
 - Linux host running the intended V1 audio stack
-- A USB audio device verified to expose at least four independent playback channels
+- Behringer U-PHORIA UMC404HD as the leading candidate, subject to Linux/ALSA
+  four-channel playback verification
 - Separate master line-output stage and headphone amplifier for the prototype
 - Two-channel or multichannel audio analyzer/recording interface with sufficient
   dynamic range for ART-03 and ART-09
@@ -58,8 +59,10 @@ cue affect master or master controls affect cue.
 
 ### A. Verify device and channel mapping
 
-1. Enumerate audio devices and confirm the candidate interface reports at least four
-   simultaneous playback channels at the intended sample rate.
+1. Enumerate audio devices and confirm the UMC404HD reports at least four
+   simultaneous playback channels under Linux/ALSA at the intended sample rate. If
+   it does not, stop: reject this interface for the Linux V1 test rig and select a
+   verified alternative.
 2. Play four distinct, low-level identification tones, one per output channel.
 3. Measure all physical outputs. Confirm channels 1/2 are the master pair and 3/4
    the cue pair, with no swapped, duplicated, or missing channels.
