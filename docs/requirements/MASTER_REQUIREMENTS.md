@@ -1,6 +1,6 @@
 # Mixer Master Requirements
 
-**Revision:** 0.1
+**Revision:** 0.2
 **Status:** Proposed baseline
 **Approval state:** Governing prompt accepted; engineering decisions pending
 
@@ -24,6 +24,14 @@ No dedicated cue button, headphone-volume knob, play/pause button, pad, or touch
 is approved for the baseline. Cue and headphone volume shall initially be implemented
 through the platter/display interface.
 
+The integrated platter press remains the baseline selection mechanism. The user has
+authorized evaluating one independent select button per deck as a conditional
+substitute only if mechanical or usability testing shows the platter press cannot
+meet the acceptance criteria. The substitute must replace the platter press function,
+not duplicate it; do not add buttons now. Any proposed placement and resulting control
+layout revision must be documented before implementation. This allowance does not
+authorize a cue button, play/pause button, or headphone-volume control.
+
 ## 3. Mandatory functional requirements
 
 | ID | Requirement |
@@ -43,6 +51,7 @@ through the platter/display interface.
 | FR-013 | Prevent cue selection, cue volume, or headphone connection from altering the master mix |
 | FR-014 | Run on battery and recharge through USB-C where technically feasible |
 | FR-015 | Support music transfer using standard removable storage or USB mass storage |
+| FR-016 | Provide one deliberate deck-selection action per deck; use the integrated platter press by default, with a separate select button only as an evidence-backed substitute |
 
 ## 4. Interface and safety requirements
 
@@ -55,6 +64,7 @@ through the platter/display interface.
 | SAF-005 | A cued deck shall never enter the master bus solely due to cue selection |
 | SAF-006 | Display/menu rotation shall not seek or scratch a playing deck unless playback manipulation mode is active |
 | SAF-007 | Low battery shall limit or shut down motor/audio safely |
+| SAF-008 | Ordinary scratching shall not trigger deck selection; selection actuation shall not disturb platter sensing or damage the drive assembly |
 
 ## 5. Target measurable acceptance limits
 

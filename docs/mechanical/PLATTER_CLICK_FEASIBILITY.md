@@ -14,6 +14,8 @@ rotation, angular sensing, manual manipulation, and integrated push selection
 - The press load must not damage or misalign the motor, shaft, bearing, or sensor.
 - Ordinary scratching must not trigger the selection switch.
 - The menu interface must not turn ordinary playback manipulation into a seek.
+- Provide one selection action per deck. The baseline is the integrated platter
+  press; a separate button is an explicitly authorized conditional substitute.
 
 No enclosure dimensions, motor part, sensor part, press force, or axial travel is
 approved by this concept.
@@ -48,7 +50,21 @@ requires flexible wiring and creates a moving mass. Both are explicit test risks
 This is a mechanical hypothesis only. It does not assert that a particular motor,
 encoder, bearing, or switch can fit the target enclosure.
 
-## 3. Drive concepts to compare
+## 3. Conditional fallback: independent select button
+
+The user has authorized evaluating a separate select button **only if necessary**.
+It is a substitute for the platter's press-to-click function, not an additional
+button alongside it. The platter continues to rotate for audio manipulation and
+rotary menu navigation; the button provides the selection action.
+
+Consider this fallback only if the integrated mechanism still causes sensor
+misalignment/dropout, motor or bearing loading, or false selections after reasonable
+mechanical tuning, or if user testing finds the press action too unreliable. Record
+the failed test and rationale first. The exact button location and revised top-panel
+drawing remain subject to a documented layout review. No cue, play/pause, or
+headphone-volume control is authorized by this exception.
+
+## 4. Drive concepts to compare
 
 | Drive concept | Potential advantage | Main risk | V1 disposition |
 |---|---|---|---|
@@ -59,7 +75,7 @@ encoder, bearing, or switch can fit the target enclosure.
 Select based on measured scratch feel, recovery, noise, and safe stall behavior—not
 motor price or nominal RPM alone.
 
-## 4. Sensor and menu-state implications
+## 5. Sensor and menu-state implications
 
 - Prefer a sensor arrangement whose measured angle is not materially changed by the
   platter's click stroke. A sensor and target mounted on the same floating cartridge
@@ -74,7 +90,7 @@ motor price or nominal RPM alone.
   actuation threshold. A press alone must never start or stop public playback unless
   the confirmed interaction design explicitly defines that action.
 
-## 5. Prototype test fixture
+## 6. Prototype test fixture
 
 Build an open mechanical fixture before designing the enclosure:
 
@@ -91,7 +107,7 @@ Build an open mechanical fixture before designing the enclosure:
 Use the fixture to compare drive concepts and adjust spring rate, axial travel, switch
 force, and motor torque. Do not infer the final mechanical fit from the fixture.
 
-## 6. Proposed acceptance tests
+## 7. Proposed acceptance tests
 
 All numeric limits below are development targets to refine; none has been measured.
 
@@ -110,7 +126,7 @@ The required force, maximum axial stroke, cycle count, speed tolerance, and ther
 limits must be set after component datasheets and initial user testing. No pass result
 may be claimed until a physical fixture is tested.
 
-## 7. Open questions and stop gates
+## 8. Open questions and stop gates
 
 - Can the floating-cartridge bearing take repeated axial load without transferring
   damaging force to the motor shaft?
@@ -121,6 +137,8 @@ may be claimed until a physical fixture is tested.
   fast manual reversal?
 - What switch force and axial travel distinguish deliberate selection from
   scratching?
+- If the integrated press fails, can one dedicated select button per deck preserve
+  fast menu operation without adding other controls?
 - Does the control gesture remain usable while the opposite deck is on-air?
 
 Do not freeze the drive, encoder, switch, battery, or enclosure until the fixture

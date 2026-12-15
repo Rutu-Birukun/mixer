@@ -12,3 +12,5 @@ FR-013,Cue does not alter master,cue/master crosstalk test,V1,UNT,"routing,softw
 FR-014,Battery operation,battery runtime test,V1,UNT,"battery,power"
 SAF-001,No output pops,on/off/ramp test,V1,UNT,"muting,software"
 SAF-005,Cue selection cannot add master deck,master endpoint test,V1,UNT,"crossfader,software"
+FR-016,One selection action per deck with evidence-backed substitute only if integrated press fails,design review and usability test,V1,AWAIT,"platter,control layout,UI"
+SAF-008,Scratching must not trigger selection or disturb platter sensing,press and scratch cycle test,V1,UNT,"platter,encoder,switch,motor"
