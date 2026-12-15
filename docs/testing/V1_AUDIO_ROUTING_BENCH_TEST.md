@@ -127,3 +127,7 @@ measurements, with the signal path and analyzer noise floor recorded.
 hardware-level compatibility, crosstalk, latency, or cue-isolation claim is made.
 The next physical gate is to obtain a four-output candidate interface and execute
 sections 4A-4C before committing to a custom codec or production audio design.
+
+The ideal software routing model and its unit tests are in `test/audio_route_sim.py`
+and `test/test_audio_route_sim.py`; the six software-level unit tests pass. Their
+results do not replace this bench test.
