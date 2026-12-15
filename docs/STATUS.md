@@ -1,7 +1,7 @@
 # Project Status
 
 **Current phase:** V1 audio-path verification planning
-**Revision:** 0.8
+**Revision:** 0.9
 **Date:** 2026-12-15
 
 ## Completed
@@ -19,6 +19,7 @@
 - Four-channel identification WAV generator and tests added for a future ALSA check
 - Floating-cartridge platter/click mechanism and V1 test gates documented
 - Conditional separate deck-select button fallback recorded with user authorization
+- Parametric platter inertia and preliminary motor torque screen calculated
 
 ## Not yet completed
 
@@ -27,6 +28,7 @@
 - Digital routing tests do not represent analog hardware performance
 - Four-channel output mapping has not been tested on an actual interface
 - Platter mechanism has not been built or physically tested
+- Platter mass, drag torque, motor torque, and thermal behavior remain unmeasured
 - Separate select button remains an unselected fallback; no layout change made
 - CAD and enclosure layout
 - Exact BOM and sourcing
@@ -37,6 +39,7 @@
 
 ## Current next action
 
-Advance the platter fixture by screening motor, bearing, and encoder candidates
-against the mechanical test gates. The UMC404HD Linux/ALSA check remains pending
-until an interface and Linux host are available.
+Measure/estimate the rotating assembly mass and friction, then compare actual motor
+datasheets against `docs/mechanical/PLATTER_INERTIA_AND_MOTOR_SCREEN.md`. The
+UMC404HD Linux/ALSA check remains pending until an interface and Linux host are
+available.
