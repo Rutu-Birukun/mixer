@@ -33,8 +33,8 @@ before the test is run.
   dynamic range for ART-03 and ART-09
 - Calibrated loads appropriate to the line output and headphone amplifier
 - Oscilloscope or transient recorder for switching/startup checks
-- Test tracks or a deterministic tone generator with distinct tones for Deck A and
-  Deck B; keep test levels at or below -12 dBFS
+- Four-channel identification WAV from
+  `test/generate_four_channel_stimulus.py`; its default output is -18 dBFS
 - Headphones for listening confirmation; use the calibrated load/analyzer for level
   and isolation measurements
 
@@ -63,7 +63,9 @@ cue affect master or master controls affect cue.
    simultaneous playback channels under Linux/ALSA at the intended sample rate. If
    it does not, stop: reject this interface for the Linux V1 test rig and select a
    verified alternative.
-2. Play four distinct, low-level identification tones, one per output channel.
+2. Generate and play the four-channel identification WAV, one distinct tone per
+   output channel. Begin at a low monitor level and raise only after confirming the
+   expected channel-to-connector mapping.
 3. Measure all physical outputs. Confirm channels 1/2 are the master pair and 3/4
    the cue pair, with no swapped, duplicated, or missing channels.
 4. Repeat after reboot and after disconnect/reconnect. Record device identity,
