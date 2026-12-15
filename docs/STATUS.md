@@ -1,7 +1,7 @@
 # Project Status
 
-**Current phase:** V1 architecture compatibility review
-**Revision:** 0.2
+**Current phase:** V1 audio-path verification planning
+**Revision:** 0.3
 **Date:** 2026-12-15
 
 ## Completed
@@ -12,10 +12,12 @@
 - Candidate dual-bus audio routing recorded
 - Initial requirements traceability registered
 - Preliminary component compatibility matrix drafted; candidates remain unverified
+- Independent master/cue bench test procedure defined
 
 ## Not yet completed
 
 - Manufacturer datasheet review and component dimensional verification
+- Four-output audio device not yet obtained; master/cue hardware tests not run
 - CAD and enclosure layout
 - Exact BOM and sourcing
 - Complete firmware
@@ -25,6 +27,6 @@
 
 ## Current next action
 
-Verify primary-source specifications and select a Linux-compatible four-output V1
-audio path. Build a motor/encoder test fixture before freezing mechanical or battery
-components.
+Obtain a four-output Linux-compatible audio interface and execute
+`docs/testing/V1_AUDIO_ROUTING_BENCH_TEST.md`; no audio hardware is available in the
+current development environment.
