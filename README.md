@@ -1,10 +1,14 @@
 # Mixer
 
-Mixer is a standalone, battery-powered dual-deck digital turntable and music mixer with independent stereo master and headphone cue outputs. This repository is the authoritative development workspace for V1, V2, and V3.
+Mixer is a standalone, battery-powered dual-deck digital turntable and music mixer
+with independent stereo master and headphone cue outputs. This repository is the
+authoritative development workspace for V1, V2, and V3.
 
 ## Status
 
-The project is in **requirements and feasibility stage**. No component selection, mechanical dimension, firmware build, or test result is presented as physically validated unless it has an entry in the testing register.
+The project is in **requirements and feasibility stage**. No component selection,
+mechanical dimension, firmware build, or test result is presented as physically
+validated unless it has an entry in the testing register.
 
 ## Repository layout
 
@@ -27,3 +31,7 @@ The project is in **requirements and feasibility stage**. No component selection
 - `render/` - approved product visualizations
 - `build-instructions/` - assembly and calibration procedures
 - `archive/` - superseded revisions
+
+Start with `docs/requirements/MASTER_REQUIREMENTS.md`, then review
+`docs/electronics/COMPONENT_COMPATIBILITY.md` for the current unverified V1
+candidate matrix and architecture gates.
