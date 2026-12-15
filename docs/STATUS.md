@@ -1,7 +1,7 @@
 # Project Status
 
 **Current phase:** V1 audio-path verification planning
-**Revision:** 0.9
+**Revision:** 1.0
 **Date:** 2026-12-15
 
 ## Completed
@@ -20,6 +20,7 @@
 - Floating-cartridge platter/click mechanism and V1 test gates documented
 - Conditional separate deck-select button fallback recorded with user authorization
 - Parametric platter inertia and preliminary motor torque screen calculated
+- Motor-drive trade study completed; low-speed direct-drive BLDC is the leading test path
 
 ## Not yet completed
 
@@ -29,6 +30,7 @@
 - Four-channel output mapping has not been tested on an actual interface
 - Platter mechanism has not been built or physically tested
 - Platter mass, drag torque, motor torque, and thermal behavior remain unmeasured
+- No exact motor/driver datasheet or part has been verified
 - Separate select button remains an unselected fallback; no layout change made
 - CAD and enclosure layout
 - Exact BOM and sourcing
@@ -39,7 +41,7 @@
 
 ## Current next action
 
-Measure/estimate the rotating assembly mass and friction, then compare actual motor
-datasheets against `docs/mechanical/PLATTER_INERTIA_AND_MOTOR_SCREEN.md`. The
+Obtain manufacturer datasheets for low-speed direct-drive BLDC candidates and
+compare torque/current/dimensions against the inertia screen and fixture gates. The
 UMC404HD Linux/ALSA check remains pending until an interface and Linux host are
 available.
