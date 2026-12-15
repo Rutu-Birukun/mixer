@@ -1,7 +1,7 @@
 # Project Status
 
-**Current phase:** Requirements and feasibility
-**Revision:** 0.1
+**Current phase:** V1 architecture compatibility review
+**Revision:** 0.2
 **Date:** 2026-12-15
 
 ## Completed
@@ -11,10 +11,11 @@
 - Candidate V1 processing architecture recorded
 - Candidate dual-bus audio routing recorded
 - Initial requirements traceability registered
+- Preliminary component compatibility matrix drafted; candidates remain unverified
 
 ## Not yet completed
 
-- Component datasheets and dimensional verification
+- Manufacturer datasheet review and component dimensional verification
 - CAD and enclosure layout
 - Exact BOM and sourcing
 - Complete firmware
@@ -24,5 +25,6 @@
 
 ## Current next action
 
-Proceed to a component compatibility matrix and V1 architecture freeze, including
-processor, multichannel codec, motor, encoder, display, storage, and power candidates.
+Verify primary-source specifications and select a Linux-compatible four-output V1
+audio path. Build a motor/encoder test fixture before freezing mechanical or battery
+components.

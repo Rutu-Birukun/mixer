@@ -31,3 +31,7 @@ validated unless it has an entry in the testing register.
 - `render/` - approved product visualizations
 - `build-instructions/` - assembly and calibration procedures
 - `archive/` - superseded revisions
+
+Start with `docs/requirements/MASTER_REQUIREMENTS.md`, then review
+`docs/electronics/COMPONENT_COMPATIBILITY.md` for the current unverified V1
+candidate matrix and architecture gates.
