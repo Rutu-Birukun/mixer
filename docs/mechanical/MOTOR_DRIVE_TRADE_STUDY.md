@@ -227,3 +227,41 @@ experience, not an enclosure-constrained V1 product candidate.
 No motor is ready for purchase or design freeze. The GM3506, once exact torque
 definition and controller behavior are confirmed, should precede a 60–90 mm
 frameless motor for a compact prototype.
+
+## 11. GM3506 fixture decision
+
+The iFlight GM3506 is the leading compact V1 fixture candidate at the current
+evidence level. It is dimensionally plausible: approximately 40 mm diameter,
+17.8 mm height, 64 g, with a hollow shaft shown in the product screenshots.
+
+Strengths:
+
+- Direct-drive footprint is compatible with the 76.2 mm platter concept.
+- Seller-listed load torque is extremely large relative to the ideal platter
+  inertia estimate.
+- Listed 12 V/1 A load and 25 W maximum power appear manageable for an initial
+  electronics bench.
+- Low motor mass and 40 mm diameter may fit beside the deck assembly.
+
+Risks requiring bench confirmation:
+
+- The 600-1000 g·cm listing may describe load torque, a different operating point,
+  or a broad/ambiguous product range; it must not be assumed as exact continuous
+  platter torque.
+- At 2149-2375 rpm no-load at 16 V, 33⅓ rpm is an unusually low operating speed.
+  The controller must limit torque and smooth commutation while maintaining control.
+- The motor may not include Hall sensors. It can still be used with external angular
+  sensing, but commutation startup and closed-loop control need a compatible
+  sensorless or encoder-assisted controller.
+- The listed resistance, no-load current, and speed may vary across production
+  batches or be measured under a different supply point.
+- The hollow-shaft coupling and axial click load require a separate bearing/hard
+  stop. The motor shaft must not become the platter's vertical load path.
+- The driver must isolate motor PWM and current transients from the audio electronics
+  and storage system.
+
+The GM3506 is now a suitable candidate for **one or two motor test fixtures**, but
+it is not approved for enclosure or BOM freeze. Buy only enough hardware to validate
+torque limiting, low-speed commutation, encoder response, noise, heat, and physical
+coupling. Two motors should not be ordered until the first fixture demonstrates safe
+control and repeatable scratch feel.

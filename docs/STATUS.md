@@ -23,6 +23,7 @@
 - Motor-drive trade study completed; low-speed direct-drive BLDC is the leading test path
 - GM3506 and Maxon A-max candidate evidence captured from user screenshots
 - DCX 10 S and 60-90 mm frameless brushless candidate evidence captured
+- GM3506 promoted to leading compact fixture candidate; still untested
 
 ## Not yet completed
 
