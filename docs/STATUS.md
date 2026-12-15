@@ -1,7 +1,7 @@
 # Project Status
 
 **Current phase:** V1 audio-path verification planning
-**Revision:** 0.6
+**Revision:** 0.8
 **Date:** 2026-12-15
 
 ## Completed
@@ -15,8 +15,10 @@
 - Independent master/cue bench test procedure defined
 - User-supplied UMC404HD guide screenshots confirm four playback line outputs
 - Ideal digital master/cue routing model and unit tests added
-- Six software routing unit tests pass; physical audio path remains untested
+- Nine software tests pass (six routing, three stimulus); physical audio path remains untested
 - Four-channel identification WAV generator and tests added for a future ALSA check
+- Floating-cartridge platter/click mechanism and V1 test gates documented
+- Conditional separate deck-select button fallback recorded with user authorization
 
 ## Not yet completed
 
@@ -24,14 +26,17 @@
 - UMC404HD Linux/ALSA channel mapping is not confirmed; audio hardware tests not run
 - Digital routing tests do not represent analog hardware performance
 - Four-channel output mapping has not been tested on an actual interface
+- Platter mechanism has not been built or physically tested
+- Separate select button remains an unselected fallback; no layout change made
 - CAD and enclosure layout
 - Exact BOM and sourcing
 - Complete firmware
 - Schematics and wiring
 - Manufacturing build instructions
+- Physical, bench, or software test results
 
 ## Current next action
 
-Verify UMC404HD four-channel playback under Linux/ALSA before purchase or test-rig
-acceptance. Then execute `docs/testing/V1_AUDIO_ROUTING_BENCH_TEST.md`; no audio
-hardware is available in the current development environment.
+Advance the platter fixture by screening motor, bearing, and encoder candidates
+against the mechanical test gates. The UMC404HD Linux/ALSA check remains pending
+until an interface and Linux host are available.
