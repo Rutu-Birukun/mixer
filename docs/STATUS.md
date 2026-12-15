@@ -21,6 +21,8 @@
 - Conditional separate deck-select button fallback recorded with user authorization
 - Parametric platter inertia and preliminary motor torque screen calculated
 - Motor-drive trade study completed; low-speed direct-drive BLDC is the leading test path
+- GM3506 and Maxon A-max candidate evidence captured from user screenshots
+- DCX 10 S and 60-90 mm frameless brushless candidate evidence captured
 
 ## Not yet completed
 
@@ -31,6 +33,7 @@
 - Platter mechanism has not been built or physically tested
 - Platter mass, drag torque, motor torque, and thermal behavior remain unmeasured
 - No exact motor/driver datasheet or part has been verified
+- GM3506 torque interpretation is ambiguous; Maxon exact orderable model is unresolved
 - Separate select button remains an unselected fallback; no layout change made
 - CAD and enclosure layout
 - Exact BOM and sourcing
