@@ -2,9 +2,9 @@
 
 **Revision:** 0.1
 **Status:** Preliminary candidate matrix — no parts selected
-**Evidence boundary:** Manufacturer links are identified below, but direct web access
-was unavailable during this pass. Treat specifications as unverified until the
-linked datasheet/product document is read and recorded locally.
+**Evidence boundary:** The UMC404HD Quick Start Guide specifications below were
+read from user-supplied screenshots. Other product candidates remain unverified;
+current manufacturer pages could not be fetched in this environment.
 
 ## Summary recommendation
 
@@ -32,7 +32,7 @@ matrix alone.
 | V1 audio/library processor | Raspberry Pi 4 Model B, development-board configuration | Linux, local filesystem, dual software decoders, and USB host make it a practical V1 research platform | Benchmark two MP3 decoders, reverse/variable-rate PCM access, EQ and mixing under the actual ALSA device; measure dropout and end-to-end control latency. Validate thermal and battery draw. | Preferred V1 evaluation platform; not frozen |
 | Integrated compute option | Raspberry Pi Compute Module 4 with a custom carrier | Could reduce assembly volume after architecture proof | Carrier must expose storage, power, USB audio, and required real-time MCU links; availability and lifecycle also require checking | V2/V3 candidate only |
 | Platter/control real-time MCU | Teensy 4.1 | Suitable candidate to own deterministic GPIO, motor PWM, encoder capture, click sensing, and ADC acquisition | Confirm timer/PWM allocation, interrupt load, ADC performance/noise, control-link latency, and library support. It should not be assumed to provide the complete dual-deck MP3/audio engine. | Recommended companion-controller candidate |
-| Four-channel audio conversion, V1 | Linux-compatible USB audio interface with at least four independently addressable playback outputs | Separates Linux audio from custom I2S/TDM driver work; outputs 1/2 can be master and 3/4 cue | Must prove simultaneous independent channels, ALSA channel mapping, startup mute, channel isolation, latency, and availability. Add separate line-output conditioning and headphone amplifier as required. | Preferred V1 proof path; exact interface TBD |
+| Four-channel audio conversion, V1 | Behringer U-PHORIA UMC404HD | User-supplied Behringer Quick Start Guide screenshots specify four 1/4-inch TRS playback line outputs (channels 1/2 and 3/4), plus separate main outputs. This maps naturally to master and cue test pairs. | The guide lists Mac OS X and Windows support but does not establish Linux/ALSA compatibility. Verify one synchronized four-channel playback stream, output mapping, current device revision, availability, and simultaneous operation before purchase or acceptance. Use outputs 3/4 into a separate headphone amplifier; do not rely on its headphone selector/output. | Leading V1 bench candidate; Linux validation pending |
 | Multichannel codec, integrated design | TI PCM3168A | Multi-channel codec family is a plausible way to implement independent DAC paths on a custom board | Do not connect directly to a Pi based on channel count alone. Verify serial audio format, clocking, channel mapping, Linux driver/device-tree support, board layout, output conditioning, and headphone amplifier. | Candidate for custom electronics; interface unverified |
 | Pi audio HAT alternative | HiFiBerry DAC8x | Potential multi-output Pi development board | Verify it exposes four independent channels to the selected Pi/software stack and that master/cue can be routed simultaneously; still needs a separate headphone amp and independent line circuitry. | Candidate to investigate against USB path |
 | Angle sensing | Magnetic SPI absolute encoder, e.g. ams OSRAM AS5048A family | Absolute angle and direction can be useful for scratch recovery and startup position | Verify update rate, sensor latency, magnet/air-gap tolerance, eccentricity error, vertical motion tolerance, and SPI timing in the actual floating platter assembly. | Candidate; do not freeze |
@@ -94,6 +94,7 @@ claims remain calculated until a complete prototype is measured.
 
 | Candidate | Manufacturer/product source |
 |---|---|
+| Behringer U-PHORIA UMC404HD | [Behringer Quick Start Guide mirrored by Full Compass](https://www.fullcompass.com/common/files/24700-BehringerUMC404HDDatasheet.pdf) — user supplied screenshots of specifications and setup pages |
 | Raspberry Pi 4 Model B | https://www.raspberrypi.com/products/raspberry-pi-4-model-b/ |
 | Raspberry Pi Compute Module 4 | https://www.raspberrypi.com/products/compute-module-4/ |
 | Teensy 4.1 | https://www.pjrc.com/store/teensy41.html |
@@ -109,9 +110,11 @@ Until that review is complete, the linked parts are comparison candidates only.
 
 ## Evidence and status
 
-- Manufacturer pages were not retrievable in the current research environment
-  (DNS lookup unavailable); links above are reference targets, not claims that the
-  sources were read in this session.
+- The supplied guide identifies four playback line outputs and a USB 2.0 Type-B
+  connection, and lists supported sample rates through 192 kHz. Its software support
+  table names Mac OS X and Windows, not Linux; this is not evidence of ALSA support.
+- These details were inspected in screenshots, not independently downloaded from
+  Behringer. All remaining candidate data requires primary-source verification.
 - No product has been bench-tested, dimension-checked, or physically validated.
 - All selections remain **proposed** or **open**.
 

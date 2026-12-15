@@ -1,7 +1,7 @@
 # Project Status
 
 **Current phase:** V1 audio-path verification planning
-**Revision:** 0.3
+**Revision:** 0.4
 **Date:** 2026-12-15
 
 ## Completed
@@ -13,11 +13,12 @@
 - Initial requirements traceability registered
 - Preliminary component compatibility matrix drafted; candidates remain unverified
 - Independent master/cue bench test procedure defined
+- User-supplied UMC404HD guide screenshots confirm four playback line outputs
 
 ## Not yet completed
 
 - Manufacturer datasheet review and component dimensional verification
-- Four-output audio device not yet obtained; master/cue hardware tests not run
+- UMC404HD Linux/ALSA channel mapping is not confirmed; audio hardware tests not run
 - CAD and enclosure layout
 - Exact BOM and sourcing
 - Complete firmware
@@ -27,6 +28,6 @@
 
 ## Current next action
 
-Obtain a four-output Linux-compatible audio interface and execute
-`docs/testing/V1_AUDIO_ROUTING_BENCH_TEST.md`; no audio hardware is available in the
-current development environment.
+Verify UMC404HD four-channel playback under Linux/ALSA before purchase or test-rig
+acceptance. Then execute `docs/testing/V1_AUDIO_ROUTING_BENCH_TEST.md`; no audio
+hardware is available in the current development environment.
